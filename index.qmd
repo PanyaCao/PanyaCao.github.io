@@ -2,7 +2,7 @@
 title: "Panya Cao"
 subtitle: "Biology Student"
 # `profile.jpg` photo by Jan Tinneberg on https://unsplash.com
-image: profile.jpg
+image: profilephoto.jpeg
 image-alt: "Photo of a door partially open revealing a green landscape"
 about: # https://quarto.org/docs/websites/website-about.html
   template: trestles
@@ -19,8 +19,11 @@ A little bit about me and my life.
 
 ## Education
 
-Reed College, Portland \| Oregon \| Sept 2024 - June 2028
+Reed College, Portland \| Oregon \| Sept 2024 - May 2028
 
 ## Experience
 
-Workplace \| Job title \| April 20XX - present
+Reed College \| Housing Advisor \| Sept 2026 - present
+
+Reed College \| Overnight Host \| Sept 2025 -  May 2026
+
