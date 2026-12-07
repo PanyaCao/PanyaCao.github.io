@@ -1,0 +1,13 @@
+---
+title: "work experience"
+
+editor: source
+---
+
+## headers 
+
+text 
+
+- list 
+- item 2 
+    - subitem 

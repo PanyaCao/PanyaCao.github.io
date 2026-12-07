@@ -11,13 +11,27 @@
     "href": "index.html#education",
     "title": "Panya Cao",
     "section": "Education",
-    "text": "Education\nReed College, Portland | Oregon | Sept 2024 - May 2028"
+    "text": "Education\nReed College | Oregon | Sept 2024 - May 2028"
   },
   {
     "objectID": "index.html#experience",
     "href": "index.html#experience",
     "title": "Panya Cao",
     "section": "Experience",
-    "text": "Experience\nAlaska Endeavour Research & Education | Crew and logistics coordinator | June - July 2026\nWorkplace | Job title | April 20XX - present"
+    "text": "Experience\nReed College | Housing Advisor | Sept 2026 - present\nR/V Alaska Endeavour | Crew and Logistics coordinator | Summer 2026\nReed College | Overnight Host | Sept 2025 - May 2026"
+  },
+  {
+    "objectID": "work experience.html",
+    "href": "work experience.html",
+    "title": "work experience",
+    "section": "",
+    "text": "text\n\nlist\nitem 2\n\nsubitem"
+  },
+  {
+    "objectID": "work experience.html#headers",
+    "href": "work experience.html#headers",
+    "title": "work experience",
+    "section": "",
+    "text": "text\n\nlist\nitem 2\n\nsubitem"
   }
 ]
